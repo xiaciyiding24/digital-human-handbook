@@ -1,5 +1,17 @@
 # 数字人 AI 视频与直播手册助手 · Skill 包
 
+<a id="top"></a>
+
+![封面：数字人视频 与直播手册 — Digital Human Video & Livestream Handbook](assets/cover.png)
+
+> **中文** · 13 章生产知识库：技术选型、形象与声音克隆、六条生产线、直播架构与合规。
+>
+> **English** · A queryable, executable production handbook for AI digital-human video and livestreaming — 13 chapters, 206 comparison tables, 160 templates, chapter and page citations, fully offline with optional local RAG.
+
+**中文** · [English](#english)
+
+---
+
 把《数字人 · AI 视频 · AI 短剧 · 数字人直播 —— 完全工作手册》（第 1 版，2026 年 12 月）做成可查询、可执行的生产知识库。
 
 - **13 章全文无损转录**：3013 个正文段落、206 张对照表（7202 个单元格）、1647 个代码段落（1454 行有效内容）、55 个提示框、667 个标题、174 条目录条目、194 条编号来源全部保留，自动化核对缺失为 0。
@@ -112,3 +124,5 @@ digital-human-handbook/
 ## English
 
 **Complete digital-human AI-video & livestreaming handbook assistant.** A queryable, executable production knowledge base: 13 chapters, 206 comparison tables and 160 copy-paste template blocks (data as of Dec 2026). Covers technology selection, extracting face/three-view/wardrobe/voice assets from real footage, DHP task packs, TTS & voice cloning, six talking-head production lines, Douyin/Kuaishou/Bilibili livestream architecture with latency budgets, novel-to-short-drama adaptation, local-deployment hardware sizing, and AI-content labeling compliance. Pure text, zero dependencies, fully offline (Ollama/LM Studio/vLLM/llama.cpp friendly), with an optional offline RAG mode.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
