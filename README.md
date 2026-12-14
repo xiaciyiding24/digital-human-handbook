@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/digital-human-handbook。阅读 SKILL.md 后，用数字人手册助手，帮我选择数字人技术路线，并列出开始制作前的检查清单。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/digital-human-handbook.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：纯文本 · 零依赖 · 可离线 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 把《数字人 · AI 视频 · AI 短剧 · 数字人直播 —— 完全工作手册》（第 1 版，2026 年 12 月）做成可查询、可执行的生产知识库。
 
 - **13 章全文无损转录**：3013 个正文段落、206 张对照表（7202 个单元格）、1647 个代码段落（1454 行有效内容）、55 个提示框、667 个标题、174 条目录条目、194 条编号来源全部保留，自动化核对缺失为 0。
