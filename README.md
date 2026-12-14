@@ -109,3 +109,6 @@ digital-human-handbook/
 - 手册为技术科普与方法参考，不构成法律意见、投资建议或对任何平台的官方解释。
 
 详细来源与整理说明见 `SOURCE.md`。
+## English
+
+**Complete digital-human AI-video & livestreaming handbook assistant.** A queryable, executable production knowledge base: 13 chapters, 206 comparison tables and 160 copy-paste template blocks (data as of Dec 2026). Covers technology selection, extracting face/three-view/wardrobe/voice assets from real footage, DHP task packs, TTS & voice cloning, six talking-head production lines, Douyin/Kuaishou/Bilibili livestream architecture with latency budgets, novel-to-short-drama adaptation, local-deployment hardware sizing, and AI-content labeling compliance. Pure text, zero dependencies, fully offline (Ollama/LM Studio/vLLM/llama.cpp friendly), with an optional offline RAG mode.
