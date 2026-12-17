@@ -4,9 +4,9 @@
 
 ![封面：数字人视频 与直播手册 — Digital Human Video & Livestream Handbook](assets/cover.png)
 
-> **中文** · 13 章生产知识库：技术选型、形象与声音克隆、六条生产线、直播架构与合规。
+> **中文** · 数字人 AI 视频与直播手册：13 章、206 张对照表、160 段模板，选型、克隆、TTS、六条生产线、直播与合规，可离线
 >
-> **English** · A queryable, executable production handbook for AI digital-human video and livestreaming — 13 chapters, 206 comparison tables, 160 templates, chapter and page citations, fully offline with optional local RAG.
+> **English** · Digital-human video and livestreaming handbook: 13 chapters, 206 tables, 160 templates — selection, cloning, TTS, 6 production lines, livestreaming, compliance, offline
 
 **中文** · [English](#english)
 
